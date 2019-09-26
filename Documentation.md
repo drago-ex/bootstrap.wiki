@@ -4,10 +4,10 @@
 $app = new Drago\ExtraConfigurator;
 
 // Auto-loading Classes.
-$app->addRobotLoader(__DIR__ . '/path/to/dir');
+$app->addRobotLoader(__DIR__);
 
 // Search configuration files.
-$app->addFindConfig(__DIR__ . '/path/to/dir');
+$app->addFindConfig(__DIR__);
 
 // Run application.
 $app->running();
