@@ -11,7 +11,7 @@ $app->addAutoload(__DIR__);
 $app->addFindConfig(__DIR__ . '/path/to/dir');
 
 // Run application.
-$app->run();
+$app->running();
 ```
 
 ## Description of the method that searches for configuration files
