@@ -16,7 +16,7 @@ $app->running();
 
 **Description of the method that searches for configuration files**
 
-When running an application, the existence of the cache (Drago.CacheConf) is verified, and if it is empty, it activates
+When running an application, the existence of the cache **(Drago.CacheConf)** is verified, and if it is empty, it activates
 searching for configuration files. During searches, the paths to the configuration files found are found,
 which is stored in the cache and then passed to the system container.
 
