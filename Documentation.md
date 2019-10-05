@@ -1,17 +1,26 @@
 **Configuration example**
 
 ```php
-// Configure the application.
-$app = new Drago\ExtraConfigurator;
+class Bootstrap
+{
+	public static function boot(): ExtraConfigurator
+	{
+		$app = new ExtraConfigurator;
 
-// Auto-loading Classes.
-$app->addRobotLoader(__DIR__);
+		// ...
 
-// Search configuration files.
-$app->addFindConfig(__DIR__);
+		// Finder configuration files.
+		$app->addFindConfig(__DIR__);
 
-// Run application.
-$app->running();
+		return $app;
+	}
+}
+```
+
+```php
+// index.php
+$boot = Bootstrap::boot();
+$boot->app()->run();
 ```
 
 **Description of the method that searches for configuration files**
